@@ -74,9 +74,11 @@ I specialize in turning messy data into clear business insights — especially i
 
 <div align="center">
 
-![Shadab's GitHub Stats](https://github-readme-stats.vercel.app/api?username=shadabkazi02-cpu&show_icons=true&theme=default&hide_border=true&title_color=1F4E79&icon_color=2E75B6&text_color=333333)
+![Shadab's GitHub Stats](https://github-readme-stats.vercel.app/api?username=shadabkazi02-cpu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shadabkazi02-cpu&layout=compact&hide_border=true&title_color=1F4E79&text_color=333333)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shadabkazi02-cpu&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=shadabkazi02-cpu&theme=tokyonight&hide_border=true)
 
 </div>
 
